@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Personal Portfolio Website</title>
+   <link rel="stylesheet" href="naveen.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="header"> 
+    <div class="container">
+        <nav>
+            <img src="C:\Users\SILIVERU NAVEEN\OneDrive\Documents\images\logo.png" class="logo">
+            <ul>
+                 <li><a href="#"> Home</a>
+                 </li>
+                   <li><a href="#"> About</a>
+                     </li>
+                       <li><a href="#"> Service</a>
+                       </li>
+                         <li><a href="#"> Portfolio</a>
+                        </li>
+                         <li><a href="#">Contact</a>
+                        </li>
+            </ul>
+        </nav>
+        </div>
+
+            <div class="header-text">
+            <p> 	Full Stack Developer</p>
+            <h1> Hi , I ' m   <br> <span> Siliveru Naveen </span></br> From India </h1>
+             </div> 
+    </div>
+</div>
+
+          <div  id="about">
+<div  class=" container">  
+    <div class="row"> 
+        <div  class=" about-col-1"> 
+         <img src="C:\Users\SILIVERU NAVEEN\OneDrive\Documents\images\naveenimages.png"> 
+        </div> 
+
+        <div class="about-col-2">   
+             <h1 class="sub-title"> About Me</h1>
+
+             <p> "Hi, I'm Naveen Siliveru  <br> I am  passionate about Developing differnt kinds of websites<br> I create  e.g., visually appealing designs, engaging content, etc. that mention the impact, e.g., tell stories, solve problems, etc.. Explore my work to see how I can help you" </p>
+
+             <div  class="tab-tittles">
+ <p class="tab-links" onclick="opentab('skills')">Skills</p>
+<p class="tab-links" onclick="opentab('experience')">Experience</p>
+<p class="tab-links" onclick="opentab('education')">Education</p>
+
+             </div>
+                  <div  class="tab-contents" id = "skills"> 
+                   <ul>
+                <li> <span>WebDeveloper <br> webApp development </span></li>
+
+                <li><span> CoreJava </span> <br>  basic logic designing</li>
+
+                <li><span> Spring Boot </span><br> Backend logic development</li>
+
+                <li><span>RespApi </span><br> Developing BusinessApplications</li> 
+                   </ul>
+                </div>
+
+
+                <div  class="tab-contents" id="experience"> 
+                   <ul>
+                <li> <span>2022-2023 </span> <br> software Full Stack intern</li>
+
+                <li><span> 2023 -2025 </span><br> technical support executive at  Wsfx global Pay  </li>
+               
+                   </ul>
+                </div>
+
+      
+                  <div  class="tab-contents" id = "education"> 
+                   <ul>
+                <li> <span>  2022 </span> <br> Electrical Engineering eng at SIET with 70%</li>
+
+                <li><span> 2018</span> <br> Intermediate at Sri Chaitanya Junior College with 90%</li>
+
+                <li><span> 2016 </span><br> SSC  at Enkoor  with 80%</li>
+                   </ul>
+                </div>
+
+
+
+   
+                 </div>
+        </div>
+
+         
+</div>
+
+</div>
+ </div>
+ <!----------- Services-->
+ <div id="services">
+     <div  clas=" container" >
+        <h1 class="sub-title">My  Services </h1> 
+        
+         <div class="service-list">
+           <div class="services-list">
+  <div> 
+    <i class="fab fa-css3-alt"></i>
+    <h2>Web Development</h2>
+   <p>    Worked on login Page</p>
+    <p>  Worked on Register Page </p>
+     <p>  Developed  Digital Clock</p>
+    <a href="#">Learn more</a>
+  </div>
+
+  <div> 
+    <i class="fas fa-mug-hot"></i>
+    <h2>Backend Developer</h2>
+     <p></p> 
+    <a href="#">Learn more</a>
+  </div>
+ <div>
+  <i class="fab fa-linkedin">  </i>
+  <a href="https://www.linkedin.com/in/naveen-siliveru-8b1426226/">linkedin</a>
+ </div>
+
+
+
+  <div> 
+     <i class="fab fa-github"></i>
+     <a href=" https://github.com/Naveensiliveru/Naveen">Git</a>
+  </div>
+
+
+
+
+  <!--------------Contact-->
+
+
+    </div>
+   </div>
+ </div>
+
+
+</div>
+
+
+     </div>
+
+ </div>
+
+ <script> 
+  var tablinks = document.getElementsByClassName("tab-links");
+ var tabscontents = document.getElementsByClassName("tab-contents");
+ function opentab(tabname) {
+    for (let tablink of tablinks) {
+        tablink.classList.remove("active-link");
+    }
+    for (let tabcontent of tabscontents) {
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+
+
+ </script>
+       
+</body>
+</html>
